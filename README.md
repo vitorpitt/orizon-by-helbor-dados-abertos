@@ -10,12 +10,12 @@ Página com os conjuntos de dados: https://vitorpitt.github.io/orizon-by-helbor-
 
 | Arquivo | O que tem | Linhas | Fonte |
 |---|---|---|---|
-| [`dados/orizon-by-helbor-unidades.csv`](dados/orizon-by-helbor-unidades.csv) | as 32 unidades por pavimento, final, tipologia e área privativa | 32 | ficha técnica (15/10/2026), book (27/10/2026) e paper (outubro de 2026) oficiais da Helbor |
-| [`dados/orizon-by-helbor-plantas.csv`](dados/orizon-by-helbor-plantas.csv) | as seis tipologias, de 269,85 a 799,90 m² | 6 | ficha técnica (15/10/2026), book (27/10/2026) e paper (outubro de 2026) oficiais da Helbor |
-| [`dados/orizon-by-helbor-ambientes.csv`](dados/orizon-by-helbor-ambientes.csv) | os 21 ambientes de uso comum por pavimento | 21 | ficha técnica (15/10/2026), book (27/10/2026) e paper (outubro de 2026) oficiais da Helbor |
-| [`dados/orizon-by-helbor-ficha-tecnica.csv`](dados/orizon-by-helbor-ficha-tecnica.csv) | ficha técnica | 26 | ficha técnica (15/10/2026), book (27/10/2026) e paper (outubro de 2026) oficiais da Helbor |
+| [`dados/orizon-unidades.csv`](dados/orizon-unidades.csv) | as 32 unidades por pavimento, final, tipologia e área privativa | 32 | ficha técnica (15/10/2026), book (27/10/2026) e paper (outubro de 2026) oficiais da Helbor |
+| [`dados/orizon-plantas.csv`](dados/orizon-plantas.csv) | as seis tipologias, de 269,85 a 799,90 m² | 6 | ficha técnica (15/10/2026), book (27/10/2026) e paper (outubro de 2026) oficiais da Helbor |
+| [`dados/orizon-ambientes.csv`](dados/orizon-ambientes.csv) | os 21 ambientes de uso comum por pavimento | 21 | ficha técnica (15/10/2026), book (27/10/2026) e paper (outubro de 2026) oficiais da Helbor |
+| [`dados/orizon-ficha-tecnica.csv`](dados/orizon-ficha-tecnica.csv) | ficha técnica | 26 | ficha técnica (15/10/2026), book (27/10/2026) e paper (outubro de 2026) oficiais da Helbor |
 
-Os arquivos são cópia dos CSVs publicados em https://orizon.apartments/dados, separados por ponto e vírgula, em UTF-8. Ficam de fora só os campos que mudam com o andamento das vendas (disponibilidade, estágio comercial e registro de incorporação). Sem preço.
+Os arquivos são cópia idêntica, byte a byte e com o mesmo nome, dos CSVs publicados em https://orizon.apartments/dados: separados por ponto e vírgula, em UTF-8. Não têm preço nem campos que mudam com o andamento das vendas.
 
 ## Licença
 
