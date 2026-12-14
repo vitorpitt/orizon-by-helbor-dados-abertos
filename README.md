@@ -1,6 +1,6 @@
 # Dados abertos do Orizon by Helbor
 
-O [Orizon by Helbor](https://orizon.apartments/) é um lançamento da Helbor na Av. Presidente Wilson, 82, de frente para a ciclovia, o Jardim da Orla e a praia de Santos (SP): 32 apartamentos de 269,85 a 799,90 m², dois por andar.
+O [Orizon by Helbor](https://orizon.apartments/) é um lançamento da Helbor na Av. Presidente Wilson, 82, de frente para a ciclovia, o Jardim da Orla e a praia de Santos (SP): 32 apartamentos de 269,85 a 803,14 m², dois por andar.
 
 Página com os conjuntos de dados: https://vitorpitt.github.io/orizon-by-helbor-dados-abertos/ · Página original no site: https://orizon.apartments/dados
 
@@ -10,10 +10,10 @@ Página com os conjuntos de dados: https://vitorpitt.github.io/orizon-by-helbor-
 
 | Arquivo | O que tem | Linhas | Fonte |
 |---|---|---|---|
-| [`dados/orizon-unidades.csv`](dados/orizon-unidades.csv) | as 32 unidades por pavimento, final, tipologia e área privativa | 32 | ficha técnica (15/10/2026), book (27/10/2026) e paper (outubro de 2026) oficiais da Helbor |
-| [`dados/orizon-plantas.csv`](dados/orizon-plantas.csv) | as seis tipologias, de 269,85 a 799,90 m² | 6 | ficha técnica (15/10/2026), book (27/10/2026) e paper (outubro de 2026) oficiais da Helbor |
+| [`dados/orizon-unidades.csv`](dados/orizon-unidades.csv) | as 32 unidades por pavimento, final, tipologia e área privativa | 32 | ficha técnica (15/10/2026), book (27/10/2026), paper (outubro de 2026) e tabela de vendas (dezembro de 2026) oficiais da Helbor |
+| [`dados/orizon-plantas.csv`](dados/orizon-plantas.csv) | as seis tipologias, de 269,85 a 803,14 m² | 6 | ficha técnica (15/10/2026), book (27/10/2026), paper (outubro de 2026) e tabela de vendas (dezembro de 2026) oficiais da Helbor |
 | [`dados/orizon-ambientes.csv`](dados/orizon-ambientes.csv) | os 21 ambientes de uso comum por pavimento | 21 | ficha técnica (15/10/2026), book (27/10/2026) e paper (outubro de 2026) oficiais da Helbor |
-| [`dados/orizon-ficha-tecnica.csv`](dados/orizon-ficha-tecnica.csv) | ficha técnica | 26 | ficha técnica (15/10/2026), book (27/10/2026) e paper (outubro de 2026) oficiais da Helbor |
+| [`dados/orizon-ficha-tecnica.csv`](dados/orizon-ficha-tecnica.csv) | ficha técnica | 34 | ficha técnica (15/10/2026), book (27/10/2026), paper (outubro de 2026) e tabela de vendas (dezembro de 2026) oficiais da Helbor |
 
 Os arquivos são cópia idêntica, byte a byte e com o mesmo nome, dos CSVs publicados em https://orizon.apartments/dados: separados por ponto e vírgula, em UTF-8. Não têm preço nem campos que mudam com o andamento das vendas.
 
